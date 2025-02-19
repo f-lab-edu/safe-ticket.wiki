@@ -25,7 +25,7 @@
   @Query(value = "SELECT * FROM ticket WHERE ticket_id IN (:ticketIds) AND status = 'AVAILABLE'")
   List<Ticket> findAvailableTicketsWithLock(@Param("ticketIds") List<Long> ticketIds);
   ```
-- 비관적 잠금은 잠김이 해제될 때 까지 대기하는 문제 발생 (티켓 예매 서비스상 바로 예외 처리하도록 nativeQuery를 사용하여 수정)
+- 비관적 잠금은 잠김이 해제될 때 까지 대기하는 문제 발생 (티켓 예매 서비스상 대기하지 않고 바로 예외 처리하도록 nativeQuery를 사용하여 수정)
   ```java
   @Query(value = "SELECT * FROM ticket WHERE ticket_id IN (:ticketIds) AND status = 'AVAILABLE' FOR UPDATE NOWAIT", nativeQuery = true)
   List<Ticket> findAvailableTicketsWithLock(@Param("ticketIds") List<Long> ticketIds);
