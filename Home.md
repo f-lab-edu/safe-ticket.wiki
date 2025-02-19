@@ -6,4 +6,5 @@
 - [개발 환경 설정](./Setup-Guide)  
 - [아키텍처 개요](./Architecture)  
 - [API 명세](./API-Docs)  
-- [데이터베이스 설계](./Database-Design)  
+- [데이터베이스 설계](./Database-Design) 
+- [이슈](./Issue)
