@@ -33,3 +33,15 @@
 - [잠금 Github](https://github.com/gominnam/dev-knowledge-hub/blob/main/spring-notes/lock.md)
 </details>
 
+
+3. 대용량 트래픽으로 인한 서버 과열문제
+<details>
+  <summary>해결방법</summary>
+
+### AWS ALB(로드밸런싱)을 설정하여 복수의 서버에 트래픽 분산
+
+- AWS Application Load Balancer(ALB)를 사용하여 트래픽을 여러 서버에 고르게 분산하였습니다.
+- ALB는 트래픽 양에 따라 자동으로 확장 및 축소할 수 있어 대용량 트래픽 상황에서도 안정적인 서비스 제공이 가능합니다.
+- [로드밸런서 Github](https://github.com/gominnam/dev-knowledge-hub/blob/main/project-document/safe-ticket/loadbalancer.md)
+
+</details>
