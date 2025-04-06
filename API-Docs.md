@@ -32,3 +32,27 @@
         "ticketIds": [1, 3]
     }
     ```
+
+## 주문
+
+- **URL**: `/orders`
+- **Method**: `POST`
+- **Request**:
+    ```json
+    {
+        "userId": 13,
+        "showtimeId": 1,
+        "ticketIds": [1, 3]
+    }
+    ```
+
+- **Response**:
+    ```json
+    {
+        "orderId": 1,
+        "userId": 13,
+        "amount": 100000,
+        "ticketIds": [1, 3],
+        "status": "PENDING"
+    }
+    ```
