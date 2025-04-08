@@ -1,3 +1,6 @@
+## 테이블 구조
+>
+
 ![Database ERD 구조](https://github.com/f-lab-edu/safe-ticket/blob/main/images/database-erd.png)
 
 
